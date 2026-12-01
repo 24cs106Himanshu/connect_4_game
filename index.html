@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Connect 4</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <main class="game-shell">
+        <section class="intro">
+            <p class="eyebrow">Classic board game</p>
+            <h1>Connect 4</h1>
+            <p class="subtitle">Drop pieces into the grid and line up four in a row before your opponent does.</p>
+        </section>
+
+        <section class="status-card" aria-live="polite">
+            <h2 id="winner"></h2>
+        </section>
+
+        <section class="board-wrap">
+            <div id="board" aria-label="Connect 4 board"></div>
+        </section>
+    </main>
+</body>
+</html>
